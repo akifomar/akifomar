@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:064E3B,100:6D28D9&height=240&section=header&text=AKIF%20OMAR&fontSize=68&fontColor=F8FAFC&fontAlignY=36&desc=WEB%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20SECURITY&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Akif Omar — web, systems, security" />
@@ -9,7 +8,7 @@
 
 Student developer making small, useful web projects while building foundations in Python, Linux, networking and cybersecurity.
 
-[**Explore my work ↗**](https://github.com/akifomar?tab=repositories) &nbsp; · &nbsp; [**Connect on LinkedIn ↗**](https://www.linkedin.com/in/akifomar/)
+[**Interactive portfolio ↗**](https://akifomar.github.io/) &nbsp; · &nbsp; [**Explore my work ↗**](https://github.com/akifomar?tab=repositories) &nbsp; · &nbsp; [**Connect on LinkedIn ↗**](https://www.linkedin.com/in/akifomar/)
 
 </div>
 
@@ -55,6 +54,57 @@ A clean browser calculator exploring JavaScript logic, input handling and respon
 <sub>HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript</sub>
 
 [**View project ↗**](https://github.com/akifomar/minimal-calculator) &nbsp;·&nbsp; [Live demo](https://akifomar.github.io/minimal-calculator/)
+
+</td>
+<td width="50%" valign="top">
+
+#### 02 &nbsp; / &nbsp; Network Fundamentals
+
+An interactive guide that traces a packet through the TCP/IP stack.
+
+<sub>JavaScript &nbsp;·&nbsp; TCP/IP &nbsp;·&nbsp; Learning tool</sub>
+
+[**View project ↗**](https://github.com/akifomar/network-fundamentals) &nbsp;·&nbsp; [Explore the packet path](https://akifomar.github.io/network-fundamentals/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 03 &nbsp; / &nbsp; Study Sprint
+
+A local-first study planner for focused blocks, tasks and browser-based storage.
+
+<sub>JavaScript &nbsp;·&nbsp; Local storage &nbsp;·&nbsp; Productivity</sub>
+
+[**View project ↗**](https://github.com/akifomar/study-planner) &nbsp;·&nbsp; [Plan a sprint](https://akifomar.github.io/study-planner/)
+
+</td>
+<td width="50%" valign="top">
+
+#### 04 &nbsp; / &nbsp; Interactive Portfolio
+
+A single file web portfolio featuring a live interactive canvas, theme switcher and working browser terminal.
+
+<sub>HTML &nbsp;·&nbsp; Canvas &nbsp;·&nbsp; JavaScript</sub>
+
+[**View project ↗**](https://github.com/akifomar/akifomar.github.io) &nbsp;·&nbsp; [Live site](https://akifomar.github.io/)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+---
+
+<samp>MAKE IT USEFUL &nbsp; / &nbsp; UNDERSTAND WHY IT WORKS</samp>
+
+[GitHub](https://github.com/akifomar) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/akifomar/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,55:064E3B,100:0B1220&height=100&section=footer" width="100%" alt="" />
+
+</div>
 
 </td>
 <td width="50%" valign="top">
