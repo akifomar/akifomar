@@ -116,8 +116,8 @@ A clean browser calculator exploring JavaScript logic, keyboard input handling a
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=akifomar&show_icons=true&bg_color=0B1220&title_color=A78BFA&icon_color=34D399&text_color=E2E8F0&hide_border=true" alt="Akif Omar GitHub Stats" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akifomar&layout=compact&bg_color=0B1220&title_color=A78BFA&text_color=E2E8F0&hide_border=true" alt="Akif Omar Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=akifomar&show_icons=true&bg_color=0B1220&title_color=A78BFA&icon_color=34D399&text_color=E2E8F0&hide_border=true" alt="Akif Omar GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akifomar&layout=compact&bg_color=0B1220&title_color=A78BFA&text_color=E2E8F0&hide_border=true" alt="Akif Omar Top Languages" />
 
 ***
 
