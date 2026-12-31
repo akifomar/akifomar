@@ -186,6 +186,118 @@ A fast browser calculator built to sharpen vanilla JavaScript state handling, ke
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 05 &nbsp;/&nbsp; Bobina
+
+Fast, clean video and audio downloader (web UI + macOS CLI) powered by `yt-dlp`, `ffmpeg`, and `deno`.
+
+`Python` `Streamlit` `yt-dlp` `FFmpeg`
+
+<br />
+
+<a href="https://github.com/akifomar/bobina">
+  <img src="https://img.shields.io/badge/REPO-E11D48?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+#### 06 &nbsp;/&nbsp; Digital Design Study Hub
+
+Interactive study hub featuring a 4-variable K-Map builder, Hamming (7,4) lab, mock exams, and flashcards.
+
+`JavaScript` `HTML` `CSS`
+
+<br />
+
+<a href="https://akifomar.github.io/digital-design-study-hub/">
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-E11D48?style=flat-square" alt="Live Demo" />
+</a>
+&nbsp;
+<a href="https://github.com/akifomar/digital-design-study-hub">
+  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 07 &nbsp;/&nbsp; Hostel Mess Feedback Analyzer
+
+Menu-driven Python CLI to collect, validate, rank, and analyze hostel mess meal feedback from CSV data.
+
+`Python` `CSV` `CLI`
+
+<br />
+
+<a href="https://github.com/akifomar/hostel-mess-feedback-analyzer">
+  <img src="https://img.shields.io/badge/REPO-E11D48?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+#### 08 &nbsp;/&nbsp; Campus Event Hub
+
+Responsive campus event discovery and demo registration web app built with vanilla web technologies.
+
+`HTML` `CSS` `JavaScript`
+
+<br />
+
+<a href="https://akifomar.github.io/campus-event-hub/">
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-E11D48?style=flat-square" alt="Live Demo" />
+</a>
+&nbsp;
+<a href="https://github.com/akifomar/campus-event-hub">
+  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 09 &nbsp;/&nbsp; Point-Line Flowers
+
+Interactive generative point-line botanical sketches built with standalone HTML and Canvas.
+
+`HTML` `Canvas` `Generative Art`
+
+<br />
+
+<a href="https://akifomar.github.io/point-line-flowers/">
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-E11D48?style=flat-square" alt="Live Demo" />
+</a>
+&nbsp;
+<a href="https://github.com/akifomar/point-line-flowers">
+  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+#### 10 &nbsp;/&nbsp; Modelling Portfolio
+
+Fashion, editorial, and commercial modelling portfolio site deployed with GitHub Pages.
+
+`HTML` `CSS` `JavaScript`
+
+<br />
+
+<a href="https://akifomar.github.io/akif-model-portfolio/">
+  <img src="https://img.shields.io/badge/LIVE%20SITE-E11D48?style=flat-square" alt="Live Site" />
+</a>
+&nbsp;
+<a href="https://github.com/akifomar/akif-model-portfolio">
+  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+</tr>
 </table>
 
 <br />
