@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090B,55:7F1D1D,100:E11D48&height=210&section=header&text=AKIF%20OMAR&fontSize=56&fontColor=FFFFFF&fontAlignY=40&desc=CYBERSECURITY%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20WEB&descAlignY=64&descSize=15&animation=fadeIn" width="100%" alt="Akif Omar" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090B,55:7F1D1D,100:E11D48&height=200&section=header&text=AKIF%20OMAR&fontSize=56&fontColor=FFFFFF&fontAlignY=40&desc=CYBERSECURITY%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20WEB&descAlignY=64&descSize=15&animation=fadeIn" width="100%" alt="Akif Omar" />
 
 <a href="https://akifomar.github.io/portfolio3d/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF2E4C&center=true&vCenter=true&width=720&lines=%5B+%5D+CS+%26+Cybersecurity+%40+Bennett+University;%5B+%5D+Building+3D+Web+Interfaces+%26+Tools;%5B+%5D+Digging+Into+Linux%2C+Networks+%26+Security;%5B+%5D+Shipping+Code+To+Understand+The+System" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF2E4C&center=true&vCenter=true&width=720&lines=%5B+%5D+CS+%26+Cybersecurity+%40+Bennett+University;%5B+%5D+Building+Web+Interfaces%2C+CLI+Tools+%26+3D;%5B+%5D+Exploring+Linux%2C+Networks+%26+Security;%5B+%5D+Shipping+Code+To+Understand+The+System" alt="Typing SVG" />
 </a>
 
 <br />
@@ -28,34 +28,15 @@
 
 ***
 
-### ▸ SYSTEM BOOT SEQUENCE
-
-```bash
-    ___    __ __ ____ ______   ____  __  ______    ____ 
-   /   |  / //_//  _// ____/  / __ \/  |/  /   |  / __ \
-  / /| | / ,<   / / / /_     / / / / /|_/ / /| | / /_/ /
- / ___ |/ /| |_/ / / __/    / /_/ / /  / / ___ |/ _, _/ 
-/_/  |_/_/ |_/___//_/       \____/_/  /_/_/  |_/_/ |_|  
-
-[  OK  ] Mounting 3D_WebGL_Shaders.drv ............ loaded
-[  OK  ] Starting TCP/IP_Packet_Inspector ......... online
-[  OK  ] Syncing Bennett_University_CS_Node ....... connected
-[  OK  ] Initializing AI_SDLC_Workflows ........... active
-[ WARN ] Too many browser tabs detected ........... ignored
-[READY ] root@akifomar:~# Welcome to the grid. Break nothing (or everything).
-```
-
-<br />
-
 <table>
 <tr>
 <td width="56%" valign="top">
 
-### ▸ OPERATOR BRIEF
+### ▸ ABOUT
 
 Computer Science student at **Bennett University** specialising in **Cybersecurity** and serving as **Class Representative**.
 
-I build sharp web interfaces and keep digging until I understand the architecture, packets, and systems running underneath.
+I build fast web interfaces, lightweight CLI tools, and interactive demos—then dig into the architecture, packets, and systems running underneath.
 
 > **Build it fast. Break it apart. Learn how it actually works.**
 
@@ -67,11 +48,11 @@ I build sharp web interfaces and keep digging until I understand the architectur
 ```yaml
 location:  Delhi NCR, India
 track:     Cybersecurity & Systems
-building:  Interactive Web & 3D
+building:  Web Apps, CLI Tools & 3D
 studying:
-  > Linux & Shell
-  > Computer Networks (TCP/IP)
-  > Network Security & AI
+  - Linux & Shell
+  - Computer Networks (TCP/IP)
+  - Network Security & AI
 ```
 
 </td>
@@ -80,7 +61,7 @@ studying:
 
 <br />
 
-## ▸ BUILD ARCHIVE
+## ▸ SELECTED BUILDS
 
 <table>
 <tr>
@@ -90,9 +71,9 @@ studying:
 
 **Flagship WebGL Developer Space**
 
-A single file Three.js environment featuring a floating crystalline core, reactive wave terrain, smooth scroll camera motion, live theme switching, and a working command shell.
+Single-file Three.js environment featuring a floating crystalline core, reactive wave terrain, scroll-driven camera motion, live theme switching, and a built-in terminal.
 
-`Three.js` &nbsp; `WebGL` &nbsp; `JavaScript` &nbsp; `HTML5`
+`Three.js` `WebGL` `Tailwind CSS` `HTML`
 
 <br />
 
@@ -109,89 +90,9 @@ A single file Three.js environment featuring a floating crystalline core, reacti
 <tr>
 <td width="50%" valign="top">
 
-#### 01 &nbsp;/&nbsp; Network Fundamentals
+#### 01 &nbsp;/&nbsp; Bobina
 
-An interactive learning app that maps how a packet moves layer by layer across the TCP/IP stack.
-
-`JavaScript` `TCP/IP` `HTML` `CSS`
-
-<br />
-
-<a href="https://akifomar.github.io/network-fundamentals/">
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-E11D48?style=flat-square" alt="Live Demo" />
-</a>
-&nbsp;
-<a href="https://github.com/akifomar/network-fundamentals">
-  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-#### 02 &nbsp;/&nbsp; Interactive Web Portfolio
-
-A responsive developer site combining a live generative canvas, theme controls, and an in browser terminal.
-
-`Canvas` `JavaScript` `HTML` `CSS`
-
-<br />
-
-<a href="https://akifomar.github.io/">
-  <img src="https://img.shields.io/badge/LIVE%20SITE-E11D48?style=flat-square" alt="Live Site" />
-</a>
-&nbsp;
-<a href="https://github.com/akifomar/akifomar.github.io">
-  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 03 &nbsp;/&nbsp; Study Sprint
-
-A local first study planner engineered for timed focus blocks, task tracking, and browser storage.
-
-`JavaScript` `Local Storage` `Productivity`
-
-<br />
-
-<a href="https://akifomar.github.io/study-planner/">
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-E11D48?style=flat-square" alt="Live Demo" />
-</a>
-&nbsp;
-<a href="https://github.com/akifomar/study-planner">
-  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-#### 04 &nbsp;/&nbsp; Minimal Calculator
-
-A fast browser calculator built to sharpen vanilla JavaScript state handling, keyboard input, and clean UI.
-
-`HTML` `CSS` `JavaScript`
-
-<br />
-
-<a href="https://akifomar.github.io/minimal-calculator/">
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-E11D48?style=flat-square" alt="Live Demo" />
-</a>
-&nbsp;
-<a href="https://github.com/akifomar/minimal-calculator">
-  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 05 &nbsp;/&nbsp; Bobina
-
-Fast, clean video and audio downloader (web UI + macOS CLI) powered by `yt-dlp`, `ffmpeg`, and `deno`.
+Fast, clean video & audio downloader (web UI + macOS CLI) powered by `yt-dlp`, `ffmpeg`, and `deno`.
 
 `Python` `Streamlit` `yt-dlp` `FFmpeg`
 
@@ -204,9 +105,9 @@ Fast, clean video and audio downloader (web UI + macOS CLI) powered by `yt-dlp`,
 </td>
 <td width="50%" valign="top">
 
-#### 06 &nbsp;/&nbsp; Digital Design Study Hub
+#### 02 &nbsp;/&nbsp; Digital Design Study Hub
 
-Interactive study hub featuring a 4-variable K-Map builder, Hamming (7,4) lab, mock exams, and flashcards.
+Interactive study hub with a 4-variable K-Map builder, Hamming (7,4) lab, mock exams, and flashcards.
 
 `JavaScript` `HTML` `CSS`
 
@@ -225,7 +126,7 @@ Interactive study hub featuring a 4-variable K-Map builder, Hamming (7,4) lab, m
 <tr>
 <td width="50%" valign="top">
 
-#### 07 &nbsp;/&nbsp; Hostel Mess Feedback Analyzer
+#### 03 &nbsp;/&nbsp; Hostel Mess Feedback Analyzer
 
 Menu-driven Python CLI to collect, validate, rank, and analyze hostel mess meal feedback from CSV data.
 
@@ -240,9 +141,9 @@ Menu-driven Python CLI to collect, validate, rank, and analyze hostel mess meal 
 </td>
 <td width="50%" valign="top">
 
-#### 08 &nbsp;/&nbsp; Campus Event Hub
+#### 04 &nbsp;/&nbsp; Campus Event Hub
 
-Responsive campus event discovery and demo registration web app built with vanilla web technologies.
+Responsive campus event discovery and demo registration web app built with HTML, CSS, and vanilla JavaScript.
 
 `HTML` `CSS` `JavaScript`
 
@@ -261,7 +162,7 @@ Responsive campus event discovery and demo registration web app built with vanil
 <tr>
 <td width="50%" valign="top">
 
-#### 09 &nbsp;/&nbsp; Point-Line Flowers
+#### 05 &nbsp;/&nbsp; Point-Line Flowers
 
 Interactive generative point-line botanical sketches built with standalone HTML and Canvas.
 
@@ -274,6 +175,86 @@ Interactive generative point-line botanical sketches built with standalone HTML 
 </a>
 &nbsp;
 <a href="https://github.com/akifomar/point-line-flowers">
+  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+#### 06 &nbsp;/&nbsp; Web Portfolio
+
+Personal web portfolio for CS & Cybersecurity at Bennett University with a generative canvas, themes, and an in-browser terminal.
+
+`HTML` `CSS` `JavaScript` `Canvas`
+
+<br />
+
+<a href="https://akifomar.github.io/">
+  <img src="https://img.shields.io/badge/LIVE%20SITE-E11D48?style=flat-square" alt="Live Site" />
+</a>
+&nbsp;
+<a href="https://github.com/akifomar/akifomar.github.io">
+  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 07 &nbsp;/&nbsp; Network Fundamentals
+
+Interactive TCP/IP learning guide built with HTML, CSS, and JavaScript.
+
+`JavaScript` `TCP/IP` `HTML` `CSS`
+
+<br />
+
+<a href="https://akifomar.github.io/network-fundamentals/">
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-E11D48?style=flat-square" alt="Live Demo" />
+</a>
+&nbsp;
+<a href="https://github.com/akifomar/network-fundamentals">
+  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+#### 08 &nbsp;/&nbsp; Study Planner
+
+Local-first study planner with focus blocks and browser storage.
+
+`JavaScript` `CSS` `Local Storage`
+
+<br />
+
+<a href="https://akifomar.github.io/study-planner/">
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-E11D48?style=flat-square" alt="Live Demo" />
+</a>
+&nbsp;
+<a href="https://github.com/akifomar/study-planner">
+  <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 09 &nbsp;/&nbsp; Minimal Calculator
+
+Clean, responsive calculator built with vanilla HTML, CSS, and JavaScript.
+
+`HTML` `CSS` `JavaScript`
+
+<br />
+
+<a href="https://akifomar.github.io/minimal-calculator/">
+  <img src="https://img.shields.io/badge/LIVE%20DEMO-E11D48?style=flat-square" alt="Live Demo" />
+</a>
+&nbsp;
+<a href="https://github.com/akifomar/minimal-calculator">
   <img src="https://img.shields.io/badge/REPO-111114?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
 </a>
 
@@ -306,7 +287,7 @@ Fashion, editorial, and commercial modelling portfolio site deployed with GitHub
 <tr>
 <td width="50%" align="center" valign="top">
 
-### ▸ ARSENAL
+### ▸ TOOLKIT
 
 <br />
 
@@ -314,12 +295,12 @@ Fashion, editorial, and commercial modelling portfolio site deployed with GitHub
 
 <br /><br />
 
-`Network Security` &nbsp; `TCP/IP` &nbsp; `Linux` &nbsp; `AI`
+`Network Security` `TCP/IP` `Linux` `AI`
 
 </td>
 <td width="50%" valign="top">
 
-### ▸ CREDENTIALS
+### ▸ EDUCATION
 
 **Bennett University**  
 B.Tech Computer Science Engineering (Cybersecurity)  
@@ -343,12 +324,10 @@ Digital Electronics
 
 <div align="center">
 
-## ▸ LIVE TELEMETRY
+## ▸ ACTIVITY
 
-<br />
-
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=akifomar&show_icons=true&hide_border=true&bg_color=09090B&title_color=FF2E4C&text_color=D4D4D8&icon_color=FF2E4C&include_all_commits=true" alt="Akif Omar GitHub Stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akifomar&layout=compact&hide_border=true&bg_color=09090B&title_color=FF2E4C&text_color=D4D4D8" alt="Akif Omar Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=akifomar&show_icons=true&hide_border=true&bg_color=09090B&title_color=FF2E4C&text_color=D4D4D8&icon_color=FF2E4C&include_all_commits=true" alt="Akif Omar GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akifomar&layout=compact&hide_border=true&bg_color=09090B&title_color=FF2E4C&text_color=D4D4D8" alt="Akif Omar Top Languages" />
 
 <br /><br />
 
@@ -362,6 +341,6 @@ Digital Electronics
 
 <samp>MAKE IT USEFUL &nbsp;/&nbsp; UNDERSTAND WHY IT WORKS</samp>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,50:7F1D1D,100:09090B&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,50:7F1D1D,100:09090B&height=96&section=footer" width="100%" alt="" />
 
 </div>
