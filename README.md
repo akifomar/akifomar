@@ -341,6 +341,8 @@ Digital Electronics
 
 <samp>MAKE IT USEFUL &nbsp;/&nbsp; UNDERSTAND WHY IT WORKS</samp>
 
+<sub>Updated January 1, 2027</sub>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,50:7F1D1D,100:09090B&height=96&section=footer" width="100%" alt="" />
 
 </div>
