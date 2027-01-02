@@ -90,7 +90,7 @@ Single-file Three.js environment featuring a floating crystalline core, reactive
 <tr>
 <td width="50%" valign="top">
 
-#### 01 &nbsp;/&nbsp; Bobina
+#### 01 &nbsp;/&nbsp; bob
 
 Fast, clean video & audio downloader (web UI + macOS CLI) powered by `yt-dlp`, `ffmpeg`, and `deno`.
 
@@ -98,7 +98,7 @@ Fast, clean video & audio downloader (web UI + macOS CLI) powered by `yt-dlp`, `
 
 <br />
 
-<a href="https://github.com/akifomar/bobina">
+<a href="https://github.com/akifomar/bob">
   <img src="https://img.shields.io/badge/REPO-E11D48?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repo" />
 </a>
 
@@ -341,7 +341,7 @@ Digital Electronics
 
 <samp>MAKE IT USEFUL &nbsp;/&nbsp; UNDERSTAND WHY IT WORKS</samp>
 
-<sub>Updated January 1, 2027</sub>
+<sub>Updated January 2, 2027</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,50:7F1D1D,100:09090B&height=96&section=footer" width="100%" alt="" />
 
